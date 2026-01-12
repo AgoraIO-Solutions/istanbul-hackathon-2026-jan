@@ -1,73 +1,90 @@
-event:
-  name: 'Agora Hackathon'
-  date: 'June 2025'
-  description: 'Welcome to the Agora Hackathon! This repo serves as the central hub for hackathon submissions.'
-
-theme:
-  type: 'specific' # or 'open'
-  title: 'AI-Powered Real-Time Communication'
-  description: "Build innovative solutions using Agora's Conversational AI Engine to showcase Agora powered Voice-to-Voice AI."
-  focus_areas:
-    - 'Real-time video/audio communication'
-    - 'AI-powered content moderation'
-    - 'Voice and video analytics'
-    - 'Interactive live streaming'
-  technologies:
-    - 'Agora Conversational AI Engine'
-    - 'Agora RTC SDK'
-    - 'Agora Cloud Recording'
-    - 'Agora Content Moderation'
-    - 'OpenAI API'
-    - 'Hugging Face Models'
-
-contact:
-  name: 'Hermes'
-  email: 'hermes@agora.io'
-  communication:
-    platform: 'Discord' # or 'Slack', 'Discord', 'Teams', etc.
-    channel: 'hackathon-support'
-    link: 'https://discord.gg/agora-hackathon' # Optional link to join
-  additional_info: 'For urgent matters, please reach out directly via email.'
-
-submission_guidelines:
-  fork_instructions: 'Click the Fork button on the top right to create a copy of this repository under your GitHub account.'
-  clone_instructions: 'After forking, clone the repository to your local machine.'
-  team_folder_structure: |
-    submissions/
-     ├── team-name/
-     │   ├── README.md  # (Required: Describe your project)
-     │   ├── demo.mp4  # (Required: A demo video)
-     │   ├── src/  # (Your source code)
-     │   └── docs/  # (Any documentation or images)
-
-judging_criteria:
-  - name: 'Innovation'
-    weight: 15
-    description: 'Uniqueness of the idea'
-  - name: 'Functionality'
-    weight: 20
-    description: 'How well it works'
-  - name: 'Impact'
-    weight: 5
-    description: 'Real-world use case potential'
-  - name: 'Technical Execution'
-    weight: 20
-    description: 'Code quality and implementation'
-  - name: 'Documentation and Ease of Testing'
-    weight: 20
-    description: 'Quality of documentation and how easily judges can test the project'
-  - name: 'User Experience'
-    weight: 20
-    description: 'Quality of interaction and overall user experience'
-
-thought_starters:
-  - title: 'AI-Powered Customer Service'
-    description: 'Create an intelligent customer service solution that can handle complex queries and provide personalized responses.'
-  - title: 'Virtual Event Platform'
-    description: 'Develop a platform that makes virtual events more engaging and interactive using AI.'
-  - title: 'Smart Home Assistant'
-    description: 'Build an AI-powered home assistant that can understand context and provide natural interactions.'
-  - title: 'Educational AI Tutor'
-    description: 'Create an AI tutor that can adapt to different learning styles and provide personalized education.'
-  - title: 'Healthcare Communication Platform'
-    description: 'Develop a platform that helps healthcare providers communicate more effectively with patients using AI.'
+event:  
+  name: 'Voice AI Hackathon Istanbul'  
+  date: 'January 17th and January 24th, 2026'  
+  description: |-  
+    Welcome to the Voice AI Hackathon Istanbul! This onsite hackathon challenges you to build innovative voice-first conversational AI agents using Agora’s Conversational AI Engine and Agora RTC as the core for real-time, low-latency voice and video interactions.   
+      
+    Participants can choose to join onsite on either January 17th or January 24th, 2026. The two winning teams from the January 17th event will advance and be included in the final judging on January 24th.  
+      
+    **Prizes:**  
+    - Overall Winner: $2,000 cash + $3,000 worth of Convo AI minutes  
+    - Continental Winners: $1,000 cash + $1,000 worth of Convo AI minutes  
+    - 4th Place Team: $300 worth of Convo AI minutes  
+      
+    This repo serves as the central hub for hackathon submissions and resources.  
+  
+theme:  
+  type: 'specific'  
+  title: 'Conversational Voice AI Agents'  
+  description: "Build real-time voice agents that go beyond basic responses—create intelligent, interactive conversational experiences that automate processes, provide support, or engage users naturally. Projects must use Agora’s Conversational AI Engine and Agora RTC (both required) for voice handling, orchestration, real-time transmission, and delivery. Participants are free to choose additional technologies but are encouraged to integrate our supported partners for enhanced capabilities."  
+  focus_areas:  
+    - 'Real-time voice and video interaction with low-latency'  
+    - 'Conversational workflow automation'  
+    - 'Expressive and natural voice experiences'  
+    - 'Multimodal interactions (voice + video/text)'  
+    - 'Customer engagement and support automation'  
+  technologies:  
+    - 'Agora Conversational AI Engine (Required)'  
+    - 'Agora RTC SDK (Required)'  
+    - 'ElevenLabs TTS (Encouraged)'  
+    - 'Groq or other fast LLMs (Encouraged)'  
+    - 'HeyGen Avatars (Encouraged)'  
+    - 'Appwrite or similar for deployment (Encouraged)'  
+  
+contact:  
+  name: 'Shankara Dash Shivagana and Ersel Tarhan'  
+  email: 'Shankara@agora.io / Ersel.tarhan@agora.io'  
+  communication:  
+    platform: 'Slack'  
+    channel: 'hackathon-support'  
+    link: 'Invite link will be provided upon registration'  
+  additional_info: 'Teams must register via the form (link TBD). Slack invites will be sent after registration approval. For urgent questions, email the contacts directly. Teams of 1–4 members are allowed.'  
+  
+submission_guidelines:  
+  fork_instructions: 'Click the Fork button on the top right to create a copy of this repository under your GitHub account.'  
+  clone_instructions: 'After forking, clone the repository to your local machine using: git clone https://github.com/YOUR-GITHUB-USERNAME/VoiceAI-Hackathon-Istanbul-2026.git'  
+  team_folder_structure: |  
+    submissions/  
+     ├── team-name/  
+     │   ├── README.md  # (Required: Describe your project, setup, and usage instructions)  
+     │   ├── demo.mp4  # (Required: 1–2 minute demo video showcasing core features)  
+     │   ├── src/  # (Your source code)  
+     │   └── docs/  # (Any additional documentation, images, or assets)  
+  
+judging_criteria:  
+  - name: 'Technical Innovation'  
+    weight: 20  
+    description: 'How creatively and effectively the project pushes boundaries in voice AI and conversational flows'  
+  - name: 'Experience Design'  
+    weight: 20  
+    description: 'How natural, engaging, and human-like the voice interaction feels'  
+  - name: 'Integration & Use of Agora Technologies'  
+    weight: 20  
+    description: 'Effective and innovative implementation of the required Agora Conversational AI Engine and Agora RTC'  
+  - name: 'Impact & Real-World Application'  
+    weight: 15  
+    description: 'Potential for solving real problems through process automation or user engagement'  
+  - name: 'Deployment & Documentation'  
+    weight: 15  
+    description: 'Working prototype, ease of testing, and quality of README/demo'  
+  - name: 'Overall Execution'  
+    weight: 10  
+    description: 'Code quality, completeness, and polish of the submission'  
+  
+thought_starters:  
+  - title: 'Live Commerce Assistant'  
+    description: 'A voice agent that guides shoppers in real-time, answers product questions, handles recommendations, and automates checkout flows during live streams.'  
+  - title: 'Mental Health Companion Agent'  
+    description: 'A supportive voice AI that conducts empathetic conversations, offers coping strategies, and guides users through wellness exercises.'  
+  - title: 'Advanced Customer Support Agent'  
+    description: 'An intelligent voice bot that resolves complex queries, integrates with ticketing systems, and automates multi-step support workflows.'  
+  - title: 'HR Onboarding Assistant'  
+    description: 'A conversational agent that automates employee onboarding—guiding new hires through paperwork, training schedules, and Q&A via voice.'  
+  - title: 'Expense Approval Workflow Bot'  
+    description: 'Voice-driven agent for submitting, reviewing, and approving expenses with natural language, integrating approvals and notifications.'  
+  - title: 'Educational Language Tutor'  
+    description: 'Real-time voice tutor that conducts immersive language practice sessions, corrects pronunciation, and adapts to learner progress.'  
+  - title: 'Smart Appointment Scheduler'  
+    description: 'Voice agent that handles scheduling, rescheduling, reminders, and conflicts across calendars with natural conversational flow.'  
+  - title: 'E-Commerce Returns Processor'  
+    description: 'Automated voice agent that guides customers through return processes, verifies eligibility, and issues refunds seamlessly.'  
